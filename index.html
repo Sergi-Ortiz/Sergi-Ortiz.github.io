@@ -1,0 +1,19 @@
+<!doctype html>
+<!-- The built folder's own index.html: opens the Homepage, which Sphinx
+     writes as README.html because the Homepage is the repo's README.md.
+     The script does it before anything is shown, on a blank page as white as
+     the Homepage's own first moment (templates/base.html), and keeps what
+     follows "#" in the address. The link is only for browsers without scripts. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="light">
+  <title>Sergi Ortiz Ropero</title>
+  <style>html { background: #ffffff; }</style>
+  <script>location.replace("README.html" + location.hash);</script>
+  <noscript><meta http-equiv="refresh" content="0; url=README.html"></noscript>
+</head>
+<body>
+  <noscript><p><a href="README.html">Open Sergi Ortiz Ropero's website</a></p></noscript>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!doctype html>
+<html class="no-js" lang="en" data-content_root="../">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light"><link rel="search" title="Search" href="../search.html">
+
+    <link rel="shortcut icon" href="../_static/icon.png"><!-- Generated with Sphinx 9.1.1 and Furo 2025.12.19 -->
+<style>html { background: #ffffff; color-scheme: light; }</style>
+<meta name="description" content="Physics &amp; Chemistry graduate currently in an MSc Erasmus Mundus in Theoretical and Computational Chemistry. I enjoy atomistic modeling, MLIPs and making cluster nodes work endlessly.">
+<meta property="og:title" content="地獄モード">
+<meta property="og:description" content="Physics &amp; Chemistry graduate currently in an MSc Erasmus Mundus in Theoretical and Computational Chemistry. I enjoy atomistic modeling, MLIPs and making cluster nodes work endlessly.">
+<meta property="og:type" content="website">
+        <title>地獄モード - Sergi Ortiz Ropero</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=51155216" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="../_static/shared.css?v=a4550733" />
+    <link rel="stylesheet" type="text/css" href="../_static/website.css?v=f8dc45dc" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #ffffff;
+  --color-code-foreground: #24292f;
+  --font-stack: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-stack--headings: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --color-brand-primary: #1d1d1f;
+  --color-brand-content: #7d3bd6;
+  --color-brand-visited: #7d3bd6;
+  --color-highlight-on-target: #f5effc;
+  --color-foreground-primary: #1d1d1f;
+  --color-foreground-secondary: #5f5f64;
+  --color-foreground-muted: #6e6e73;
+  --color-background-primary: #ffffff;
+  --color-background-secondary: #f5f5f7;
+  --color-background-border: #e5e5ea;
+  --color-sidebar-background: #f5f5f7;
+  --color-sidebar-background-border: #e5e5ea;
+  --color-sidebar-link-text: #424245;
+  --color-sidebar-link-text--top-level: #1d1d1f;
+  --color-sidebar-item-background--hover: #e8e8ed;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  
+      }
+    }
+  }
+</style><meta name="robots" content="noindex">
+<link rel="stylesheet" href="../_static/hell-mode.css">
+<script defer src="../_static/hell-mode.js"></script>
+<script>
+  window.MathJax = {
+    loader: { load: ["input/tex", "[tex]/physics", "output/chtml", "a11y/assistive-mml"] },
+    tex: { packages: { "[+]": ["physics"] } },
+    output: { scale: 1.08, matchFontHeight: false, linebreaks: { inline: false } }
+  };
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/startup.js"></script></head>
+  <body>
+    <script>
+  document.body.dataset.theme = "light";
+  // A visitor who has just left Hell mode sees this page appear from the pale green that one faded to (website.css)
+  try {
+    if (sessionStorage.getItem("leaves-hell")) {
+      sessionStorage.removeItem("leaves-hell");
+      document.body.classList.add("comes-from-hell");
+      document.body.addEventListener("animationend", function (event) {
+        if (event.animationName === "green-fades-away") {
+          document.body.classList.remove("comes-from-hell"); // the green is gone, not only invisible
+        }
+      });
+    }
+  } catch (error) {
+    // The visitor's browser stores nothing: the page just appears
+  }
+</script>
+<script>document.body.classList.add("waits");</script>
+<img class="hell-picture" src="../images/backgrounds/hell-mode.jpg" alt="">
+<main class="hell">
+  <section class="hell-screen hell-entrance">
+    <h1 lang="ja">地獄モード</h1>
+    <p>Congratulations! Your curiosity has led you to push this inconspicuous little button, which has led you to Theoretical Chemistry hell!</p>
+    <p>To get out of this hell, you will have to correctly answer a basic quiz on Theoretical Chemistry.</p>
+    <button class="hell-button hell-start" type="button">Try to exit hell</button>
+  </section>
+  <section class="hell-screen hell-question" hidden>
+    <p class="hell-count"><b>1</b>/2</p>
+    <h2 tabindex="-1">In HF and DFT, the SCF equations have the shape:</h2>
+    <div class="hell-answers">
+      <button class="hell-answer" type="button" data-right><span class="math inline">\(\vb{FC} = \vb{SC}\boldsymbol{\varepsilon}\)</span></button>
+      <button class="hell-answer" type="button"><span class="math inline">\(\vb{FC} = \boldsymbol{\varepsilon}\vb{SC}\)</span></button>
+      <button class="hell-answer" type="button"><span class="math inline">\(\vb{FC} = \boldsymbol{\varepsilon}\vb{CS}\)</span></button>
+      <button class="hell-answer" type="button"><span class="math inline">\(\vb{FC} = \vb{CS}\boldsymbol{\varepsilon}\)</span></button>
+      </div>
+  </section>
+  <section class="hell-screen hell-question" hidden>
+    <p class="hell-count"><b>2</b>/2</p>
+    <h2 tabindex="-1">Is CASPT2 variational?</h2>
+    <div class="hell-answers">
+      <button class="hell-answer" type="button" data-right>No</button>
+      <button class="hell-answer" type="button">Yes</button>
+      <button class="hell-answer" type="button">Yes, and CC is too.</button>
+      <button class="hell-answer" type="button">No, but CC is.</button>
+      </div>
+  </section>
+  <section class="hell-screen hell-ending" hidden>
+    <p tabindex="-1">You made it! You have the minimum knowledge to avoid having to stay in this hell studying electronic structure methods for the rest of your life. Hurray!</p>
+    <a class="hell-button" href="../README.html">Leave hell</a>
+  </section>
+  <section class="hell-screen hell-disappointed" hidden>
+    <p tabindex="-1">You made Helgaker, Szabo, Ostlund, Pople, and all theoreticians disappointed :'(</p>
+    <button class="hell-button hell-retry" type="button">Retry. Prove my competence.</button>
+  </section>
+</main>
+<a class="hell-give-up" href="../README.html">I give up. I swear I will read the Szabo-Ostlund book once again after this.</a><script async="async" data-goatcounter="https://sergi-ortiz.goatcounter.com/count" src="https://gc.zgo.at/count.js"></script></body>
+</html>
